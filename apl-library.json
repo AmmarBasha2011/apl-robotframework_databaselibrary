@@ -1,20 +1,20 @@
 {
-  "name": "robotframework_databaselibrary",
-  "package": "robotframework-databaselibrary",
-  "version": "1.0.0",
-  "title": "مكتبة robotframework_databaselibrary — مكتبة DatabaseLibrary للغة APL للغة APL",
-  "description": "مكتبة DatabaseLibrary للغة APL. كلمات عربية للغة APL تلف حزمة DatabaseLibrary.",
-  "entry": "robotframework_databaselibrary_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "robotframework-databaselibrary"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "robotframework_databaselibrary"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-robotframework_databaselibrary"
+ "name": "robotframework_databaselibrary",
+ "package": "robotframework-databaselibrary",
+ "version": "1.0.0",
+ "title": "مكتبة robotframework_databaselibrary للغة APL",
+ "description": "مكتبة DatabaseLibrary للغة APL. كلمات عربية للغة APL تلف حزمة DatabaseLibrary.",
+ "entry": "robotframework_databaselibrary_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "robotframework-databaselibrary"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "robotframework_databaselibrary"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-robotframework_databaselibrary"
 }
